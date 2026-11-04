@@ -3,20 +3,24 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlen.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
+/*   By: jinho <jinho@student.42.fr>                +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 13:26:47 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/04 13:39:57 by jorperei         ###   ########.fr       */
+/*   Updated: 2026/11/04 22:39:24 by jinho            ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int	ft_strlen(char *str)
+#include <stddef.h>
+
+size_t ft_strlen(const char *str)
 {
-	int	i;
+	size_t	i;
 	
 	i = 0;
 	while (str[i])
-	i++;
+	{
+		i++;
+	}
 	return (i);
 }
 /*
