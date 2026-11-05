@@ -3,21 +3,22 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isalnum.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jinho <jinho@student.42.fr>                +#+  +:+       +#+        */
+/*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/04 23:06:27 by jinho             #+#    #+#             */
-/*   Updated: 2026/11/04 23:07:43 by jinho            ###   ########.fr       */
+/*   Updated: 2026/11/05 17:13:29 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int ft_isalnum(int i)
+int	ft_isalnum(int i)
 {
-    if ((i >='a' && i <= 'z') || (i >='A' && i <= 'Z') || (i >= '0' && i <= '9'))
+	if ((i >= 'a' && i <= 'z')
+		|| (i >= 'A' && i <= 'Z') || (i >= '0' && i <= '9'))
 	{
-		return(1);
+		return (1);
 	}
 	else
 	{
-		return(0);
+		return (0);
 	}
 }
