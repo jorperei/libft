@@ -6,7 +6,7 @@
 /*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 18:24:31 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/06 18:27:37 by jorperei         ###   ########.fr       */
+/*   Updated: 2026/11/06 19:08:27 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,22 @@
 
 char	*ft_strchr(const char *s, int c)
 {
-	
+	size_t	i;
+
+	i = 0;
+	if ((char)c == '\0')
+	{
+		while (s[i])
+			i++;
+		return ((char *)&s[i]);
+	}
+	i = 0;
+	while (s[i])
+	{
+		if (s[i] == (char) c)
+			return ((char *)&s[i]);
+		i++;
+	}
+	return (NULL);
 }
+
