@@ -6,18 +6,18 @@
 /*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 12:50:44 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/06 12:50:47 by jorperei         ###   ########.fr       */
+/*   Updated: 2026/11/06 16:26:45 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int ft_isdigit(int i)
+int	ft_isdigit(int i)
 {
-    if (i >= '0' && i <= '9')
-    {
-        return(1);
-    }
-    else
-    {
-        return (0);
-    }
+	if (i >= '0' && i <= '9')
+	{
+		return (1);
+	}
+	else
+	{
+		return (0);
+	}
 }

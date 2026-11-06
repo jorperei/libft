@@ -6,18 +6,18 @@
 /*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 12:50:52 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/06 12:50:55 by jorperei         ###   ########.fr       */
+/*   Updated: 2026/11/06 16:26:41 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-int ft_isascii(int c)
+int	ft_isascii(int c)
 {
-    if (c >= 0 && c <= 127)
-    {
-        return(1);
-    }
-    else
-    {
-        return(0);
-    }
+	if (c >= 0 && c <= 127)
+	{
+		return (1);
+	}
+	else
+	{
+		return (0);
+	}
 }
