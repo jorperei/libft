@@ -3,14 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlen.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: jinho <jinho@student.42.fr>                +#+  +:+       +#+        */
+/*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/04 13:26:47 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/05 15:10:26 by jinho            ###   ########.fr       */
+/*   Created: 2026/11/06 12:50:04 by jorperei          #+#    #+#             */
+/*   Updated: 2026/11/06 12:50:07 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include <string.h>
+#include "libft.h"
 
 size_t ft_strlen(const char *str)
 {
@@ -23,11 +23,3 @@ size_t ft_strlen(const char *str)
 	}
 	return (i);
 }
-/*
-#include <stdio.h>
-
-int	main(void)
-{
-	char s[]= "sushi";
-	printf("%d\n", ft_strlen(s));
-}*/

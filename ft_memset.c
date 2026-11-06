@@ -5,12 +5,12 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/05 15:05:28 by jinho             #+#    #+#             */
-/*   Updated: 2026/11/05 17:14:43 by jorperei         ###   ########.fr       */
+/*   Created: 2026/11/06 12:50:14 by jorperei          #+#    #+#             */
+/*   Updated: 2026/11/06 12:50:17 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-#include "./libft.h"
+#include "libft.h"
 
 void	*ft_memset(void *s, int c, size_t n)
 {
@@ -28,3 +28,4 @@ void	*ft_memset(void *s, int c, size_t n)
 	}
 	return (s);
 }
+/*this function fills the first 'n' bytes of the memory area pointed to by 's' with the byte 'c'*/
