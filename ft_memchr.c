@@ -6,7 +6,7 @@
 /*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 15:39:40 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/07 16:10:56 by jorperei         ###   ########.fr       */
+/*   Updated: 2026/11/12 16:27:18 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,9 +14,9 @@
 
 void	*ft_memchr(const void *s, int c, size_t n)
 {
-	size_t			i;
+	size_t				i;
 	const unsigned char	*ss;
-	unsigned char	cc;
+	unsigned char		cc;
 
 	i = 0;
 	ss = (const unsigned char *)s;

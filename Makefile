@@ -1,3 +1,3 @@
 NAME = libft.a
 
-SRCS =  
+SRCS = 
