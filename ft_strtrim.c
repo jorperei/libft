@@ -6,7 +6,7 @@
 /*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/12 17:45:29 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/12 18:49:37 by jorperei         ###   ########.fr       */
+/*   Updated: 2026/11/16 17:28:16 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,22 +15,22 @@
 char	*ft_strtrim(char const *s1, char const *set)
 {
 	size_t	i;
-	size_t	s1t;
+	size_t	k;
 	char	*c;
 
 	i = 0;
-	s1t = ft_strlen(s1) - 1;
+	k = ft_strlen(s1) - 1;
 	while (s1[i] && ft_strchr(set, s1[i]))
 		i++;
-	while (s1t > i && ft_strchr(set, s1[s1t]))
-		s1t--;
-	c = ft_calloc((s1t - i) + 1, (sizeof(char)));
+	while (k > i && ft_strchr(set, s1[k]))
+		k--;
+	c = ft_calloc((k - i) + 2, (sizeof(char)));
 	if (!c)
 		return (NULL);
-	ft_strlcpy(c, &(s1[i]), (s1t - i) + 1);
+	ft_strlcpy(c, &(s1[i]), (k - i) + 2);
 	return (c);
 }
-
+/*
 int	main(void)
 {
 	char const	*t1 = "i like sushi";
@@ -41,5 +41,5 @@ int	main(void)
 	printf("%s\n", c);
 	free (c);
 	return (0);
-}
+}*/
 
