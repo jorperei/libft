@@ -6,7 +6,7 @@
 /*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/07 16:11:40 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/07 16:21:36 by jorperei         ###   ########.fr       */
+/*   Updated: 2026/11/16 16:32:12 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,12 +16,12 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 {
 	const unsigned char	*ss1;
 	const unsigned char	*ss2;
-	size_t i;
+	size_t				i;
 
 	ss1 = (const unsigned char *)s1;
 	ss2 = (const unsigned char *)s2;
 	i = 0;
-	
+
 	while (i < n)
 	{
 		if (ss1[i] != ss2[i])

@@ -5,8 +5,8 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/11/10 13:26:49 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/12 16:34:56 by jorperei         ###   ########.fr       */
+/*   Created: 2026/11/16 16:32:47 by jorperei          #+#    #+#             */
+/*   Updated: 2026/11/16 16:47:31 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,13 @@ void	*ft_calloc(size_t n, size_t size)
 
 	if (n != 0 && size > SIZE_MAX / n)
 		return (NULL);
+	if (size == 0 || n == 0)
+	{
+		c = malloc(1);
+		if (!c)
+			return (NULL);
+		return (c);
+	}
 	c = malloc(n * size);
 	if (!c)
 		return (NULL);
