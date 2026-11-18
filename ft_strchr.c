@@ -6,7 +6,7 @@
 /*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 18:24:31 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/06 19:08:27 by jorperei         ###   ########.fr       */
+/*   Updated: 2026/11/18 19:29:23 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,4 +32,3 @@ char	*ft_strchr(const char *s, int c)
 	}
 	return (NULL);
 }
-

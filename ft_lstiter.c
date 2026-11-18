@@ -6,7 +6,7 @@
 /*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 14:08:13 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/18 14:19:14 by jorperei         ###   ########.fr       */
+/*   Updated: 2026/11/18 19:32:37 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 void	ft_lstiter(t_list *lst, void (*f)(void *))
 {
 	t_list	*t;
-	
+
 	if (!lst || !f)
 		return ;
 	while (lst)

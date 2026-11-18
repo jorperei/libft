@@ -6,7 +6,7 @@
 /*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 12:49:51 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/10 13:42:43 by jorperei         ###   ########.fr       */
+/*   Updated: 2026/11/18 18:25:13 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,7 +35,7 @@ void			ft_bzero(void *s, size_t n);
 void			*ft_memset(void *s, int c, size_t n);
 size_t			ft_strlen(const char *str);
 void			*ft_memcpy(void *dst, const void *src, size_t n);
-void			*ft_memmove(void *dst, const void *src, size_t len);
+void			*ft_memmove(void *dest, const void *src, size_t n);
 size_t			ft_strlcpy(char *dst, const char *src, size_t size);
 size_t			ft_strlcat(char *dst, const char *src, size_t size);
 int				ft_toupper(int c);

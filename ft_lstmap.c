@@ -6,7 +6,7 @@
 /*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/18 14:20:17 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/18 15:01:50 by jorperei         ###   ########.fr       */
+/*   Updated: 2026/11/18 19:32:47 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,7 +18,7 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *),
 	t_list	*new;
 	t_list	*t;
 	void	*c;
-	
+
 	if (!lst || !f || !del)
 		return (NULL);
 	new = NULL;

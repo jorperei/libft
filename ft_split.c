@@ -6,7 +6,7 @@
 /*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/14 13:15:41 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/18 15:28:16 by jorperei         ###   ########.fr       */
+/*   Updated: 2026/11/18 19:32:59 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -71,7 +71,6 @@ static char	**fill_words(char **arr, char const *s, char c)
 	arr[count_words(s, c)] = NULL;
 	return (arr);
 }
-
 
 char	**ft_split(char const *s, char c)
 {

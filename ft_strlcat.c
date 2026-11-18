@@ -6,7 +6,7 @@
 /*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/06 17:05:16 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/06 17:34:58 by jorperei         ###   ########.fr       */
+/*   Updated: 2026/11/18 19:28:58 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,5 +38,3 @@ size_t	ft_strlcat(char *dst, const char *src, size_t size)
 	dst[i + l] = '\0';
 	return (i + j);
 }
-
-

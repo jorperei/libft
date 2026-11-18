@@ -6,7 +6,7 @@
 /*   By: jorperei <jorperei@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/13 18:15:50 by jorperei          #+#    #+#             */
-/*   Updated: 2026/11/16 16:26:02 by jorperei         ###   ########.fr       */
+/*   Updated: 2026/11/18 19:31:29 by jorperei         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -61,5 +61,3 @@ int	main(void)
 	printf("%s\n", ft_itoa(teste));
 	return (0);
 }*/
-
-
